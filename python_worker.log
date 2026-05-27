@@ -1,0 +1,77 @@
+[python_worker] pid=38969 counter=0
+[python_worker] pid=38969 counter=1
+[python_worker] pid=38969 counter=2
+[python_worker] pid=38969 counter=3
+[python_worker] pid=38969 counter=4
+[python_worker] pid=38969 counter=5
+[python_worker] pid=38969 counter=6
+[python_worker] pid=38969 counter=7
+[python_worker] pid=38969 counter=8
+[python_worker] pid=38969 counter=9
+[python_worker] pid=38969 counter=10
+[python_worker] pid=38969 counter=11
+[python_worker] pid=38969 counter=12
+[python_worker] pid=38969 counter=13
+[python_worker] pid=38969 counter=14
+[python_worker] pid=38969 counter=15
+[python_worker] pid=38969 counter=16
+[python_worker] pid=38969 counter=17
+[python_worker] pid=38969 counter=18
+[python_worker] pid=38969 counter=19
+[python_worker] pid=38969 counter=20
+[python_worker] pid=38969 counter=21
+[python_worker] pid=38969 counter=22
+[python_worker] pid=38969 counter=23
+[python_worker] pid=38969 counter=24
+[python_worker] pid=38969 counter=25
+[python_worker] pid=38969 counter=26
+[python_worker] pid=38969 counter=27
+[python_worker] pid=38969 counter=28
+[python_worker] pid=38969 counter=29
+[python_worker] pid=38969 counter=30
+[python_worker] pid=38969 counter=31
+[python_worker] pid=38969 counter=32
+[python_worker] pid=38969 counter=33
+[python_worker] pid=38969 counter=34
+[python_worker] pid=38969 counter=35
+[python_worker] pid=38969 counter=36
+[python_worker] pid=38969 counter=37
+[python_worker] pid=38969 counter=38
+[python_worker] pid=38969 counter=39
+[python_worker] pid=38969 counter=40
+[python_worker] pid=38969 counter=41
+[python_worker] pid=38969 counter=42
+[python_worker] pid=38969 counter=43
+[python_worker] pid=38969 counter=44
+[python_worker] pid=38969 counter=45
+[python_worker] pid=38969 counter=46
+[python_worker] pid=38969 counter=47
+[python_worker] pid=38969 counter=48
+[python_worker] pid=38969 counter=49
+[python_worker] pid=38969 counter=50
+[python_worker] pid=38969 counter=51
+[python_worker] pid=38969 counter=52
+[python_worker] pid=38969 counter=53
+[python_worker] pid=38969 counter=54
+[python_worker] pid=38969 counter=55
+[python_worker] pid=38969 counter=56
+[python_worker] pid=38969 counter=57
+[python_worker] pid=38969 counter=58
+[python_worker] pid=38969 counter=59
+[python_worker] pid=38969 counter=60
+Traceback (most recent call last):
+  File "/Users/pavelprodan/Documents/diy_process_manager/demo/python_worker.py", line 11, in <module>
+    time.sleep(2)
+KeyboardInterrupt
+[python_worker] pid=40852 counter=0
+[python_worker] pid=40852 counter=1
+Traceback (most recent call last):
+  File "/Users/pavelprodan/Documents/diy_process_manager/demo/python_worker.py", line 11, in <module>
+[python_worker] pid=41010 counter=0
+[python_worker] pid=41010 counter=1
+Traceback (most recent call last):
+  File "/Users/pavelprodan/Documents/diy_process_manager/demo/python_worker.py", line 11, in <module>
+[python_worker] pid=41517 counter=0
+[python_worker] pid=41517 counter=1
+Traceback (most recent call last):
+  File "/Users/pavelprodan/Documents/diy_process_manager/demo/python_worker.py", line 11, in <module>

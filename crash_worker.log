@@ -1,0 +1,127 @@
+[crash_worker] pornesc cu pid=38970
+[crash_worker] pas=0
+[crash_worker] pas=1
+[crash_worker] pas=2
+[crash_worker] pas=3
+[crash_worker] pas=4
+[crash_worker] ies intentionat cu cod 1
+[crash_worker] pornesc cu pid=39041
+[crash_worker] pas=0
+[crash_worker] pas=1
+[crash_worker] pas=2
+[crash_worker] pas=3
+[crash_worker] pas=4
+[crash_worker] ies intentionat cu cod 1
+[crash_worker] pornesc cu pid=39078
+[crash_worker] pas=0
+[crash_worker] pas=1
+[crash_worker] pas=2
+[crash_worker] pas=3
+[crash_worker] pas=4
+[crash_worker] ies intentionat cu cod 1
+[crash_worker] pornesc cu pid=39124
+[crash_worker] pas=0
+[crash_worker] pas=1
+[crash_worker] pas=2
+[crash_worker] pas=3
+[crash_worker] pas=4
+[crash_worker] ies intentionat cu cod 1
+[crash_worker] pornesc cu pid=39173
+[crash_worker] pas=0
+[crash_worker] pas=1
+[crash_worker] pas=2
+[crash_worker] pas=3
+[crash_worker] pas=4
+[crash_worker] ies intentionat cu cod 1
+[crash_worker] pornesc cu pid=39210
+[crash_worker] pas=0
+[crash_worker] pas=1
+[crash_worker] pas=2
+[crash_worker] pas=3
+[crash_worker] pas=4
+[crash_worker] ies intentionat cu cod 1
+[crash_worker] pornesc cu pid=39243
+[crash_worker] pas=0
+[crash_worker] pas=1
+[crash_worker] pas=2
+[crash_worker] pas=3
+[crash_worker] pas=4
+[crash_worker] ies intentionat cu cod 1
+[crash_worker] pornesc cu pid=39282
+[crash_worker] pas=0
+[crash_worker] pas=1
+[crash_worker] pas=2
+[crash_worker] pas=3
+[crash_worker] pas=4
+[crash_worker] ies intentionat cu cod 1
+[crash_worker] pornesc cu pid=39351
+[crash_worker] pas=0
+[crash_worker] pas=1
+[crash_worker] pornesc cu pid=39421
+[crash_worker] pas=0
+[crash_worker] pas=1
+[crash_worker] pas=2
+[crash_worker] pas=3
+[crash_worker] pas=4
+[crash_worker] ies intentionat cu cod 1
+[crash_worker] pornesc cu pid=39469
+[crash_worker] pas=0
+[crash_worker] pas=1
+[crash_worker] pas=2
+[crash_worker] pas=3
+[crash_worker] pas=4
+[crash_worker] ies intentionat cu cod 1
+[crash_worker] pornesc cu pid=39519
+[crash_worker] pas=0
+[crash_worker] pas=1
+[crash_worker] pas=2
+[crash_worker] pas=3
+[crash_worker] pas=4
+[crash_worker] ies intentionat cu cod 1
+[crash_worker] pornesc cu pid=39555
+[crash_worker] pas=0
+[crash_worker] pas=1
+[crash_worker] pas=2
+[crash_worker] pas=3
+[crash_worker] pas=4
+[crash_worker] ies intentionat cu cod 1
+[crash_worker] pornesc cu pid=39589
+[crash_worker] pas=0
+[crash_worker] pas=1
+[crash_worker] pas=2
+[crash_worker] pas=3
+[crash_worker] pas=4
+[crash_worker] ies intentionat cu cod 1
+[crash_worker] pornesc cu pid=39639
+[crash_worker] pas=0
+[crash_worker] pas=1
+[crash_worker] pas=2
+[crash_worker] pas=3
+[crash_worker] pas=4
+[crash_worker] ies intentionat cu cod 1
+[crash_worker] pornesc cu pid=40853
+[crash_worker] pas=0
+[crash_worker] pas=1
+[crash_worker] pas=2
+[crash_worker] pas=3
+Traceback (most recent call last):
+  File "/Users/pavelprodan/Documents/diy_process_manager/demo/crash_worker.py", line 9, in <module>
+    time.sleep(1)
+KeyboardInterrupt
+[crash_worker] pornesc cu pid=41011
+[crash_worker] pas=0
+[crash_worker] pas=1
+[crash_worker] pas=2
+Traceback (most recent call last):
+  File "/Users/pavelprodan/Documents/diy_process_manager/demo/crash_worker.py", line 9, in <module>
+    time.sleep(1)
+KeyboardInterrupt
+[crash_worker] pornesc cu pid=41518
+[crash_worker] pas=0
+[crash_worker] pas=1
+[crash_worker] pas=2
+[crash_worker] pas=3
+Traceback (most recent call last):
+  File "/Users/pavelprodan/Documents/diy_process_manager/demo/crash_worker.py", line 9, in <module>
+    time.sleep(1)
+KeyboardInterrupt
