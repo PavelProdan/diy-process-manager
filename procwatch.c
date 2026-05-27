@@ -67,6 +67,7 @@ pthread_cond_t alert_available = PTHREAD_COND_INITIALIZER;
 volatile sig_atomic_t keep_running = 1;
 int global_server_fd = -1;
 
+/* Configurare socket */
 const char *get_socket_path(void) {
     char *value;
 
@@ -76,6 +77,23 @@ const char *get_socket_path(void) {
     }
 
     return SOCKET_PATH;
+}
+
+/* Helpere */
+void split_command(char *command, char *args[]) {
+    int count;
+    char *token;
+
+    count = 0;
+    token = strtok(command, " ");
+
+    while (token != NULL && count < MAX_ARGS - 1) {
+        args[count] = token;
+        count++;
+        token = strtok(NULL, " ");
+    }
+
+    args[count] = NULL;
 }
 
 char *trim(char *text) {
@@ -126,6 +144,7 @@ void set_default_process_values(Process *p){
     p->start_time = 0;
 }
 
+/* Fisier config */
 void finish_config_defaults(void){
     for (int i = 0; i < process_count; i++) {
         if (processes[i].log_file[0] == '\0' && processes[i].name[0] != '\0') {
@@ -209,6 +228,7 @@ int load_config(const char *path){
     return 0;
 }
 
+/* Cautare */
 int find_process_index_by_name(const char *name){
     for (int i = 0; i < process_count; i++) {
         if (strcmp(processes[i].name, name) == 0) {
@@ -228,21 +248,7 @@ int find_process_index_by_pid(pid_t pid) {
     return -1;
 }
 
-void split_command(char *command, char *args[]) {
-    int count;
-    char *token;
 
-    count = 0;
-    token = strtok(command, " ");
-
-    while (token != NULL && count < MAX_ARGS - 1) {
-        args[count] = token;
-        count++;
-        token = strtok(NULL, " ");
-    }
-
-    args[count] = NULL;
-}
 
 void *log_capture_thread(void *data) {
     LogThreadArgs *args;
@@ -272,6 +278,7 @@ void *log_capture_thread(void *data) {
     return NULL;
 }
 
+/* Lifecycle procese */
 int start_process_index(int index){
     int pipe_fd[2];
     pid_t pid;
@@ -455,6 +462,7 @@ int restart_process_by_name(const char *name) {
     return start_process_index(index);
 }
 
+/* Coada de alerte */
 void push_alert(const char *process_name, const char *message) {
     Alert alert;
     int i;
@@ -530,6 +538,7 @@ void *alert_consumer_thread(void *data) {
     return NULL;
 }
 
+/* Procesare /proc  */
 int read_memory_mb(pid_t pid) {
     char path[128];
     char line[MAX_LINE];
@@ -606,6 +615,7 @@ void *monitor_thread(void *data) {
     return NULL;
 }
 
+/* Detectare procese oprite si autorestart */
 void *reaper_thread(void *data) {
     int status;
     pid_t pid;
@@ -649,6 +659,10 @@ void *reaper_thread(void *data) {
     return NULL;
 }
 
+
+
+
+/* JSON pt MCP*/
 void json_escape(char *dest, const char *src, int max_dest) {
     int i=0,j=0;
 
@@ -824,6 +838,15 @@ void build_logs_response(const char *name, int lines_count, char *response, int 
     append_text(response, response_size, "]\n");
 }
 
+
+/////////////////////////////////////
+
+
+
+
+
+
+/* Procesare comenzi socket */
 void handle_command(char *command, char *response, int response_size) {
     char *cmd;
     char *arg1;
@@ -889,6 +912,7 @@ void handle_client(int client_fd) {
     write(client_fd, response, strlen(response));
 }
 
+/* Server IPC */
 void run_ipc_server(void) {
     int server_fd;
     int client_fd;
@@ -939,6 +963,7 @@ void run_ipc_server(void) {
     unlink(socket_path);
 }
 
+/* Pornire si oprire procese administrate */
 void start_autostart_processes(void) {
     for (int i = 0; i < process_count; i++) {
         if (processes[i].autostart) {
@@ -953,6 +978,7 @@ void stop_all_processes(void){
     }
 }
 
+/* Semnale si afisare stare initiala */
 void handle_signal(int signal_number) {
     (void)signal_number;
     keep_running = 0;
@@ -971,6 +997,9 @@ void print_loaded_processes(void) {
         printf("- %s: %s\n", processes[i].name, processes[i].command);
     }
 }
+
+
+
 
 int main(int argc, char *argv[]) {
     const char *config_path;
